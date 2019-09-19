@@ -1,1 +1,3 @@
 Zapelin Media Client has been developed on Debian (>9.x), being open source and posix compliant can of course be compiled for any other linux OS but we still suggest a minimal Debian 10.x installation where possible to be sure that the Operating System has minimal interference with the correct working of the software environment.
+
+[Debian 10](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.1.0-amd64-netinst.iso)
