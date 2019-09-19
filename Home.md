@@ -1,1 +1,1 @@
-Welcome to the client wiki!
+Zapelin Media Client
