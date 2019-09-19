@@ -4,3 +4,5 @@ At the moment the client is compatible with the following DVB adapters:
 
 [UT-100C](https://www.ebay.com/itm/223669070245)
 
+[DTA-2111](https://www.dektec.com/products/PCIe/DTA-2111/)
+
